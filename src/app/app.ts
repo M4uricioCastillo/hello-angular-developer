@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import {DeveloperRegistration} from './greetings/presentation/components/developer-registration/developer-registration';
+import {DeveloperGreeting} from './greetings/presentation/components/developer-greeting/developer-greeting';
 
 @Component({
   selector: 'app-root',
-  imports: [DeveloperRegistration],
+  imports: [DeveloperRegistration, DeveloperGreeting],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

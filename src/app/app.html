@@ -1,6 +1,7 @@
 <main>
-  <app-developer-registration>
+  <app-developer-registration
     (developerRegistered)="updateRegisteredDeveloperInfo($event)"
-    (registrationDeferred)="resetRegisteredDeveloperInfo()"
+    (registrationDeferred)="resetRegisteredDeveloperInfo()">
   </app-developer-registration>
+  <app-developer-greeting [firstName]="firstName" [lastName]="lastName"></app-developer-greeting>
 </main>
